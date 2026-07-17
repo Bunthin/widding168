@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Guest Manager",
+  "description": "A responsive wedding guest management platform with KHQR integration and Supabase backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
